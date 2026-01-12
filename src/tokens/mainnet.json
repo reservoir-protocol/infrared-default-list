@@ -190,6 +190,13 @@
       "symbol": "rUSD"
     },
     {
+      "address": "0xfD36896c28f168bff79C9E7D57307E4a2645Da4f",
+      "decimals": 18,
+      "image": "trusd.svg",
+      "name": "Offsite rUSD",
+      "symbol": "trUSD"
+    },
+    {
       "address": "0x541FD749419CA806a8bc7da8ac23D346f2dF8B77",
       "decimals": 18,
       "image": "solvbtc.svg",
